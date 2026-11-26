@@ -1,9 +1,7 @@
 ﻿using Content.Shared._CD.Silicons.Borgs;
-using Content.Shared.Movement.Components;
 using Content.Shared.Silicons.Borgs;
 using Content.Shared.Silicons.Borgs.Components;
 using Robust.Client.GameObjects;
-using Robust.Shared.Timing;
 
 namespace Content.Client.Silicons.Borgs;
 
@@ -17,7 +15,6 @@ public sealed partial class BorgSwitchableTypeSystem : SharedBorgSwitchableTypeS
     [Dependency] private BorgSystem _borgSystem = default!;
     [Dependency] private AppearanceSystem _appearance = default!;
     [Dependency] private SpriteSystem _sprite = default!;
-    [Dependency] private IGameTiming _timing = default!;
 
     public override void Initialize()
     {
@@ -42,9 +39,6 @@ public sealed partial class BorgSwitchableTypeSystem : SharedBorgSwitchableTypeS
         BorgTypePrototype prototype)
     {
         // CD - added checks to stop sprite state errors
-        if (!_timing.IsFirstTimePredicted)
-            return;
-
         if (!TryComp<BorgSwitchableSubtypeComponent>(entity, out var subtype) ||
             subtype.BorgSubtype != null)
         {
@@ -52,6 +46,7 @@ public sealed partial class BorgSwitchableTypeSystem : SharedBorgSwitchableTypeS
             RaiseLocalEvent(entity, ref ev);
             return;
         }
+        // CD end
 
         if (TryComp(entity, out SpriteComponent? sprite))
         {

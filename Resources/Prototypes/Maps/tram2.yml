@@ -1,0 +1,73 @@
+- type: gameMap
+  id: Tram2
+  mapName: 'Tram2'
+  mapPath: /Maps/tram2.yml
+  maxRandomOffset: 0
+  minPlayers: 35 #CD change from 45 to 35
+  maxPlayers: 65
+  patchfile: /CDMapPatches/tram2.yml #CD apply map patch
+  stations:
+    Tram2:
+      stationProto: StandardNanotrasenStation
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: 'Tram2'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationEmergencyShuttle
+          emergencyShuttlePath: /Maps/Shuttles/emergency_accordia.yml
+        - type: StationJobs
+          availableJobs:
+            #service 16
+            Captain: [ 1, 1 ]
+            HeadOfPersonnel: [ 1, 1 ]
+            Bartender: [ 2, 2 ] #CD change from 1-2 to 2-2
+            Botanist: [ 2, 2 ]
+            Chef: [ 2, 2 ]
+            Janitor: [ 2, 2 ]
+            Chaplain: [ 1, 1 ]
+            Librarian: [ 1, 1 ]
+            ServiceWorker: [ 1, 1 ]
+            Detective: [ 2, 2 ] #CD change from 1-2 to 2-2
+            TramDriver: [ 1, 1 ]
+            #engineering 8
+            ChiefEngineer: [ 1, 1 ]
+            SeniorEngineer: [ 1, 1 ] #CD addition
+            AtmosphericTechnician: [ 2, 2 ] #CD change from 3-3 to 2-2
+            StationEngineer: [ 4, 4 ] #CD change from 3-3 to 4-4
+            # TechnicalAssistant: [ 2, 2 ] # CD disabled
+            #medical 10
+            ChiefMedicalOfficer: [ 1, 1 ]
+            SeniorPhysician: [ 1, 1 ] #CD addition
+            Chemist: [ 2, 2 ]
+            MedicalDoctor: [ 4, 4 ] #CD change from 3-3 to 4-4
+            # MedicalIntern: [ 2, 2 ] # CD disabled
+            Paramedic: [ 1, 1 ] #CD change from 1-2 to 1-1
+            Psychologist: [1, 1]
+            #science 6
+            ResearchDirector: [ 1, 1 ]
+            SeniorResearcher: [ 1, 1 ] #CD addition  
+            Scientist: [ 4, 4 ] #CD change from 3-3 to 4-4
+            # ResearchAssistant: [ 2, 2 ] # CD disabled
+            #security 9
+            HeadOfSecurity: [ 1, 1 ]
+            Warden: [ 1, 1 ]
+            SeniorOfficer: [ 1, 1 ] #CD addition
+            SecurityOfficer: [ 4, 4 ] #CD change from 3-3 to 4-4
+            # SecurityCadet: [ 2, 2 ] # CD disabled
+            Lawyer: [ 2, 2 ] #CD change from 1-2 to 2-2
+            #supply 6
+            Quartermaster: [ 1, 1 ]
+            SalvageSpecialist: [ 2, 2 ]
+            CargoTechnician: [ 3, 3 ]
+            #civilian 5+
+            Passenger: [ -1, -1 ]
+            Clown: [ 1, 1 ]
+            Mime: [ 1, 1 ]
+            Musician: [ 1, 1 ]
+            Reporter: [ 1, 1 ]
+            Prisoner: [ 1, 1 ] #CD addition
+            #silicon 3
+            StationAi: [ 1, 1 ]
+            Borg: [ 2, 2 ]

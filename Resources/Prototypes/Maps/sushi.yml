@@ -1,0 +1,72 @@
+- type: gameMap
+  id: Sushi
+  mapName: 'Sushi Station'
+  mapPath: /Maps/sushi.yml
+  minPlayers: 35 #CD change from 45 to 35
+  maxPlayers: 70
+  patchfile: /CDMapPatches/sushi.yml #CD apply map patch
+  stations:
+    Sushi:
+      stationProto: StandardNanotrasenStation
+      components:
+        - type: StationNameSetup
+          mapNameTemplate: '{0} Sushi Station {1}'
+          nameGenerator:
+            !type:NanotrasenNameGenerator
+            prefixCreator: '14'
+        - type: StationEmergencyShuttle
+          emergencyShuttlePath: /Maps/Shuttles/emergency_sushi.yml
+        - type: StationJobs
+          availableJobs:
+            # Command (7)
+            Captain: [ 1, 1 ]
+            HeadOfPersonnel: [ 1, 1 ]
+            HeadOfSecurity: [ 1, 1 ]
+            ChiefMedicalOfficer: [ 1, 1 ]
+            ChiefEngineer: [ 1, 1 ]
+            ResearchDirector: [ 1, 1 ]
+            Quartermaster: [ 1, 1 ]
+            # Service (13)
+            Bartender: [ 2, 2 ]
+            Botanist: [ 2, 2 ]
+            Chef: [ 2, 2 ]
+            Janitor: [ 2, 2 ]
+            Chaplain: [ 1, 1 ]
+            Librarian: [ 1, 1 ]
+            Reporter: [ 1, 1 ]
+            ServiceWorker: [ 2, 2 ] #CD change from 1-2 to 2-2
+            # Engineering (7)
+            SeniorEngineer: [ 1, 1 ] #CD addition
+            AtmosphericTechnician: [ 2, 2 ] #CD change from 3-3 to 2-2
+            StationEngineer: [ 4, 4 ]
+            # CD TechnicalAssistant: [ 2, 2 ] # CD disabled
+            # Medical (10)
+            SeniorPhysician: [ 1, 1 ] #CD addition
+            Chemist: [ 2, 2 ]
+            MedicalDoctor: [ 5, 5 ] #CD change from 4-4 to 5-5
+            Paramedic: [ 1, 1 ]
+            # CD MedicalIntern: [ 2, 2 ] # CD disabled
+            Psychologist: [ 1, 1 ]
+            # Science (5)
+            SeniorResearcher: [ 1, 1 ] #CD addition  
+            Scientist: [ 4, 4 ]
+            # CD ResearchAssistant: [ 2, 2 ] # CD disabled
+            # Security (10)
+            Warden: [ 1, 1 ]
+            SeniorOfficer: [ 1, 1 ] #CD addition
+            SecurityOfficer: [ 4, 4 ] #CD change from 5-5 to 4-4
+            Detective: [ 1, 1 ]
+            # CD SecurityCadet: [ 2, 2 ] # CD disabled
+            Lawyer: [ 2, 2 ]
+            # Supply (6)
+            SalvageSpecialist: [ 3, 3 ]
+            CargoTechnician: [ 3, 3 ]
+            # Civilian (4+)
+            Passenger: [ -1, -1 ]
+            Clown: [ 1, 1 ]
+            Mime: [ 1, 1 ]
+            Musician: [ 1, 1 ]
+            Prisoner: [ 1, 1 ] #CD addition
+            # Silicon (3)
+            StationAi: [ 1, 1 ]
+            Borg: [ 2, 2 ] #CD change from 3-3 to 2-2
