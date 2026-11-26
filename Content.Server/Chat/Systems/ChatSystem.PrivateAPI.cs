@@ -1,5 +1,6 @@
 using System.Linq;
 using Content.Shared.Chat;
+using Content.Shared.Chat.Systems;
 using Content.Shared.Database;
 using Content.Shared.IdentityManagement;
 using Content.Shared.Radio;
@@ -207,6 +208,11 @@ public sealed partial class ChatSystem
                 _adminLogger.Add(LogType.Chat, LogImpact.Low, $"Emote from {source} as {name}: {action}");
             else
                 _adminLogger.Add(LogType.Chat, LogImpact.Low, $"Emote from {source}: {action}");
+
+        // CD - allow us to listen to any emotes
+        var ev = new CDEntityEmotedEvent(source, action);
+        RaiseLocalEvent(source, ref ev, true);
+        // end CD
     }
 
     // ReSharper disable once InconsistentNaming

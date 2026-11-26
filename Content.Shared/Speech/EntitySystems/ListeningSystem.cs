@@ -1,4 +1,5 @@
 using Content.Shared.Chat;
+using Content.Shared.Chat.Systems;
 using Content.Shared.Speech.Components;
 
 namespace Content.Shared.Speech.EntitySystems;
