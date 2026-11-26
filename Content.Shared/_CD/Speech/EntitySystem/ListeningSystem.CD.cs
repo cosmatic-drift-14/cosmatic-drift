@@ -1,13 +1,13 @@
-using Content.Server.Chat.Systems;
 using Content.Shared._CD.Speech.Components;
 using Content.Shared.Chat;
-using Content.Shared.Speech;
+using Content.Shared.Chat.Systems;
 
 // ReSharper disable once CheckNamespace
-namespace Content.Server.Speech.EntitySystems;
+namespace Content.Shared.Speech.EntitySystems;
 
 public sealed partial class ListeningSystem
 {
+    [SubscribeLocalEvent]
     private void OnEmote(ref CDEntityEmotedEvent ev)
     {
         PingEmoteListeners(ev.Source, ev.Action);

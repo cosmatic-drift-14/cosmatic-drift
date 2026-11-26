@@ -1,4 +1,5 @@
 using Content.Shared.Chat;
+using Content.Shared.Chat.Systems;
 using Content.Shared.Speech.Components;
 
 namespace Content.Shared.Speech.EntitySystems;
@@ -9,12 +10,6 @@ namespace Content.Shared.Speech.EntitySystems;
 public sealed partial class ListeningSystem : EntitySystem
 {
     [Dependency] private SharedTransformSystem _xforms = default!;
-
-    [SubscribeLocalEvent]
-    private void OnCDEntityEmote(EntitySpokeEvent ev)
-    {
-        OnSpeak(ev);
-    }
 
     [SubscribeLocalEvent]
     private void OnSpeak(EntitySpokeEvent ev)
