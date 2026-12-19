@@ -1,0 +1,89 @@
+- type: startingGear
+  id: CDGBOfficial
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitTurtleneckCDGB
+    shoes: ClothingShoesBootsLaceup
+    eyes: ClothingEyesGlasses
+    gloves: ClothingHandsGlovesLatex
+    head: ClothingHeadHatBeretCDGBFormal
+    id: BaseLanyard
+    back: ClothingBackpackSatchel
+    outerClothing: ClothingOuterCoatFormalJacketCDGB
+    pocket1: BoxFolderClipboard
+    pocket2: LuxuryPen
+
+- type: startingGear
+  id: CDGBScientist
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitButtonUpCDGB
+    shoes: ClothingShoesBootsLaceup
+    eyes: ClothingEyesGlassesChemical
+    gloves: ClothingHandsGlovesLatex
+    head: ClothingHeadHatBeretCDGB
+    id: BaseLanyard
+    back: ClothingBackpackSatchel
+    outerClothing: ClothingOuterCoatLabCDGB
+    pocket1: BoxFolderPlasticClipboard
+    pocket2: Pen
+
+- type: startingGear
+  id: CDGBOfficeWorker
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitButtonUpCDGB
+    shoes: ClothingShoesLeather
+    neck: ClothingNeckTieCDGB
+    id: BaseLanyard
+    back: ClothingBackpackSatchelLeather
+    pocket1: BoxFolderPlasticClipboard
+    pocket2: Pen
+
+- type: startingGear
+  id: CDGBEngineer
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitUtilityCDGB
+    shoes: ClothingShoesBootsJack
+    eyes: ClothingEyesGlassesUtilityCDGB
+    head: ClothingHeadHatBeretCDGB
+    id: BaseLanyard
+    belt: ClothingBeltUtilityHarnessCDGB
+    back: ClothingBackpackDuffel
+    outerClothing: ClothingOuterCoatUtilityJacketCDGB
+    pocket1: ClothingHandsGlovesColorYellow
+
+- type: startingGear
+  id: CDGBHazardEngineer
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitUtilityCDGB
+    shoes: ClothingShoesBootsJackFilled
+    eyes: ClothingEyesGlassesUtilityCDGB
+    gloves: ClothingHandsGlovesCombat
+    head: ClothingHeadHatHardhatArmoredCDGB
+    mask: ClothingMaskGasAtmos
+    id: BaseLanyard
+    belt: ClothingBeltUtilityHarnessCDGB
+    back: ClothingBackpackUtilityCDGB
+    outerClothing: ClothingOuterArmorRiot
+
+- type: startingGear
+  id: CDGBMilitary
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitUtilityCDGB
+    shoes: ClothingShoesBootsJackFilled
+    head: ClothingHeadHatBeretCDGB
+    id: BaseLanyard
+    belt: ClothingBeltMilitaryWebbingCDGB
+    back: ClothingBackpackUtilityCDGB
+    outerClothing: ClothingOuterArmorBasic
+
+- type: startingGear
+  id: CDGBHazardMilitary
+  equipment:
+    jumpsuit: ClothingUniformJumpsuitUtilityCDGB
+    shoes: ClothingShoesBootsJackFilled
+    gloves: ClothingHandsGlovesCombat
+    head: ClothingHeadHelmetMilitaryCDGB
+    mask: ClothingMaskGasSecurity
+    id: BaseLanyard
+    belt: ClothingBeltMilitaryWebbingCDGB
+    back: ClothingBackpackUtilityCDGB
+    outerClothing: ClothingOuterArmorBulletproof

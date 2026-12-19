@@ -24,3 +24,12 @@
   components:
   - type: Sprite
     sprite: _CD/Clothing/Back/Others/paramedic.rsi
+
+- type: entity
+  parent: ClothingBackpack
+  id: ClothingBackpackUtilityCDGB
+  name: CDGB utility backpack
+  description: A very robust backpack covered in Cosmatic Drift Governance Board insignia.
+  components:
+  - type: Sprite
+    sprite: _CD/Clothing/Back/Backpacks/utility_cdgb.rsi

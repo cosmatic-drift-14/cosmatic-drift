@@ -1,0 +1,8 @@
+- type: entity
+  parent: ClothingHeadHatHardhatArmored
+  id: ClothingHeadHatHardhatArmoredCDGB
+  name: CDGB armored hard hat
+  description: An armored hard hat worn by Cosmatic Drift Governance Board engineering teams while working in hazardous environments.
+  components:
+  - type: Sprite
+    sprite: _CD/Clothing/Head/Hardhats/armored_cdgb.rsi

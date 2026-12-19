@@ -1,0 +1,32 @@
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitUtilityCDGB
+  name: CDGB utility uniform
+  description: A practical uniform suited for the Cosmatic Drift Governance Board employees who face Fissure hazards head-on.
+  components:
+  - type: Sprite
+    sprite: _CD/Clothing/Uniforms/Jumpsuit/CDGB/utility.rsi
+  - type: Clothing
+    sprite: _CD/Clothing/Uniforms/Jumpsuit/CDGB/utility.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitButtonUpCDGB
+  name: CDGB button up shirt
+  description: A well cared for button up shirt commonly worn by Cosmatic Drift Governance Board scientists.
+  components:
+  - type: Sprite
+    sprite: _CD/Clothing/Uniforms/Jumpsuit/CDGB/button_up.rsi
+  - type: Clothing
+    sprite: _CD/Clothing/Uniforms/Jumpsuit/CDGB/button_up.rsi
+
+- type: entity
+  parent: ClothingUniformBase
+  id: ClothingUniformJumpsuitTurtleneckCDGB
+  name: CDGB turtleneck
+  description: A very fancy turtle neck worn by equally fancy Cosmatic Drift Governance Board officials.
+  components:
+  - type: Sprite
+    sprite: _CD/Clothing/Uniforms/Jumpsuit/CDGB/turtleneck.rsi
+  - type: Clothing
+    sprite: _CD/Clothing/Uniforms/Jumpsuit/CDGB/turtleneck.rsi

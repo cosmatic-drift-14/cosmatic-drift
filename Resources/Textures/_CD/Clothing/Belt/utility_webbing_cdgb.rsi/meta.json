@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Mix between utility belt from tgstation at https://github.com/tgstation/tgstation/commit/c838ba21dae97db345e0113f99596decd1d66039 and security webbing from Wizard's Den 14 at https://github.com/space-wizards/space-station-14/commit/90c33da521d1b402ba6edc1208a5e9229a5d7630, with edits by Nairod (Github) for CD14",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "icon"
+    },
+    {
+      "name": "equipped-BELT",
+      "directions": 4
+    },
+    {
+      "name": "inhand-left",
+      "directions": 4
+    },
+    {
+      "name": "inhand-right",
+      "directions": 4
+    }
+  ]
+}

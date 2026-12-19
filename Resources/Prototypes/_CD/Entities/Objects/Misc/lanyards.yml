@@ -1,0 +1,24 @@
+- type: entity
+  parent: Clothing
+  id: BaseLanyard
+  name: lanyard
+  description: A lanyard with a simple ID card hanging off it. Surprisingly high tech enough to hold access and HUD information.
+  components:
+  - type: Sprite
+    sprite: _CD/Objects/Misc/lanyards.rsi
+    state: icon
+  - type: Clothing
+    slots:
+    - idcard
+    sprite: _CD/Objects/Misc/lanyards.rsi
+  - type: Item
+    size: Small
+    heldPrefix: default
+  - type: Access
+  - type: IdCard
+  - type: StationRecordKeyStorage
+  - type: Tag
+    tags:
+    - DoorBumpOpener
+    - WhitelistChameleon
+    - WhitelistChameleonIdCard
