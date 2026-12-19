@@ -376,6 +376,28 @@
     - type: Clothing
       sprite: _CD/Clothing/OuterClothing/Coats/Suits/burgundy.rsi
 
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingOuterCoatUtilityJacketCDGB
+  name: CDGB Utility Jacket
+  description: A lightweight utility jacket worn by the more practically-inclined Cosmatic Drift Governance Board employees.
+  components:
+  - type: Sprite
+    sprite: _CD/Clothing/OuterClothing/Coats/utility_jacket_cdgb.rsi
+  - type: Clothing
+    sprite: _CD/Clothing/OuterClothing/Coats/utility_jacket_cdgb.rsi
+
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingOuterCoatFormalJacketCDGB
+  name: CDGB Formal Jacket
+  description: A lightweight formal jacket worn by important Cosmatic Drift Governance Board officials.
+  components:
+  - type: Sprite
+    sprite: _CD/Clothing/OuterClothing/Coats/formal_jacket_cdgb.rsi
+  - type: Clothing
+    sprite: _CD/Clothing/OuterClothing/Coats/formal_jacket_cdgb.rsi
+
 # Labcoats
 
 - type: entity
@@ -479,3 +501,23 @@
   parent: [ ClothingOuterStorageFoldableBaseOpened, ClothingOuterCoatLabStylishViro ]
   id: ClothingOuterCoatLabStylishViroOpened
   name: modern virologist lab coat
+
+- type: entity
+  parent: ClothingOuterStorageFoldableBase
+  id: ClothingOuterCoatLabCDGB
+  name: CDGB lab coat
+  description: A sleek looking labcoat worn by members of the Cosmatic Drift Governance Board.
+  components:
+  - type: Sprite
+    sprite: _CD/Clothing/OuterClothing/Coats/Labcoats/labcoat_cdgb.rsi
+  - type: Clothing
+    sprite: _CD/Clothing/OuterClothing/Coats/Labcoats/labcoat_cdgb.rsi
+  - type: Armor
+    modifiers:
+      coefficients:
+        Caustic: 0.75
+
+- type: entity
+  parent: [ClothingOuterStorageFoldableBaseOpened, ClothingOuterCoatLabCDGB]
+  id: ClothingOuterCoatLabCDGBOpened
+  name: CDGB lab coat

@@ -68,3 +68,17 @@
   parent: [ClothingHeadHelmetArmoredBaseFoldable, ClothingHeadHelmetNewsec]
   id: ClothingHeadHelmetNewsecFolded
   name: high-cut helmet
+
+- type: entity
+  parent: ClothingHeadHelmetArmoredBase
+  id: ClothingHeadHelmetMilitaryCDGB
+  name: CDGB military helmet
+  description: A heavy set helmet worn by Cosmatic Drift Governance Board militarized units. Typically reserved for the termination of anomalous threats.
+  components:
+  - type: Sprite
+    sprite: _CD/Clothing/Head/Helmets/military_cdgb.rsi
+  - type: Clothing
+    sprite: _CD/Clothing/Head/Helmets/military_cdgb.rsi
+  - type: HideLayerClothing
+    layers:
+      Hair: HEAD

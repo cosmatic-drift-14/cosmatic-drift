@@ -58,3 +58,25 @@
     sprite: _CD/Clothing/Belt/Harnesses/tool_webbing.rsi
   - type: Clothing
     sprite: _CD/Clothing/Belt/Harnesses/tool_webbing.rsi
+
+- type: entity
+  parent: ClothingBeltUtility
+  id: ClothingBeltUtilityHarnessCDGB
+  name: CDGB utility harness
+  description: A utility harness and belt combo. Commonly used by Cosmatic Drift Governance Board engineering teams.
+  components:
+  - type: Sprite
+    sprite: _CD/Clothing/Belt/utility_webbing_cdgb.rsi
+  - type: Clothing
+    sprite: _CD/Clothing/Belt/utility_webbing_cdgb.rsi
+
+- type: entity
+  parent: ClothingBeltMilitaryWebbing
+  id: ClothingBeltMilitaryWebbingCDGB
+  name: CDGB chest rig
+  description: A set of tactical webbing worn by Cosmatic Drift Governance Board members. Typically reserved for when there's a Fissure-born threat to terminate.
+  components:
+  - type: Sprite
+    sprite: _CD/Clothing/Belt/military_webbing_cdgb.rsi
+  - type: Clothing
+    sprite: _CD/Clothing/Belt/military_webbing_cdgb.rsi

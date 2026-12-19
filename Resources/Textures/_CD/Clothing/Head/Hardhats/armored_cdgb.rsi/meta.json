@@ -1,0 +1,41 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Taken from Wizard's Den 14 at https://github.com/space-wizards/space-station-14/commit/d7cf1f4f86d61688e71ea04b55c98809a91aca2f and edited by Nairod (Github) for CD14",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "icon"
+        },
+        {
+            "name": "light-icon"
+        },
+        {
+            "name": "equipped-helmet",
+            "directions": 4
+        },
+        {
+            "name": "inhand-left",
+            "directions": 4
+        },
+        {
+            "name": "inhand-right",
+            "directions": 4
+        },
+        {
+            "name": "equipped-helmet-light",
+            "directions": 4
+        },
+        {
+            "name": "inhand-left-light",
+            "directions": 4
+        },
+        {
+            "name": "inhand-right-light",
+            "directions": 4
+        }
+    ]
+}

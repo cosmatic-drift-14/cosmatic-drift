@@ -75,6 +75,40 @@
     - HamsterWearable
     - WhitelistChameleon
 
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatBeretCDGB
+  name: CDGB beret
+  description: A beret branded in Cosmatic Drift Governance Board colors.
+  components:
+  - type: Sprite
+    sprite: _CD/Clothing/Head/Hats/beret_cdgb.rsi
+  - type: Clothing
+    sprite: _CD/Clothing/Head/Hats/beret_cdgb.rsi
+  - type: Tag
+    tags:
+    - CorgiWearable
+    - ClothMade
+    - Recyclable
+    - WhitelistChameleon
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatBeretCDGBFormal
+  name: CDGB formal beret
+  description: A beret branded in Cosmatic Drift Governance Board colors. This one's extra fancy.
+  components:
+  - type: Sprite
+    sprite: _CD/Clothing/Head/Hats/beret_cdgb_formal.rsi
+  - type: Clothing
+    sprite: _CD/Clothing/Head/Hats/beret_cdgb_formal.rsi
+  - type: Tag
+    tags:
+    - CorgiWearable
+    - ClothMade
+    - Recyclable
+    - WhitelistChameleon
+
 # Cowboy hat spam follows.
 
 - type: entity

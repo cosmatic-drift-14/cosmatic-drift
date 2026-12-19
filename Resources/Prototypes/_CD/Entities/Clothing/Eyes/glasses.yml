@@ -93,3 +93,14 @@
     - type: Clothing
       sprite: _CD/Clothing/Eyes/Glasses/noir_prescription.rsi
     - type: VisionCorrection
+
+- type: entity
+  parent: ClothingEyesGlassesMeson
+  id: ClothingEyesGlassesUtilityCDGB
+  name: CDGB utility goggles
+  description: Bronze-tinted goggles used by Cosmatic Drift Governance Board engineering teams to help them with a multitude of jobs.
+  components:
+    - type: Sprite
+      sprite: _CD/Clothing/Eyes/Glasses/utility_cdgb.rsi
+    - type: Clothing
+      sprite: _CD/Clothing/Eyes/Glasses/utility_cdgb.rsi

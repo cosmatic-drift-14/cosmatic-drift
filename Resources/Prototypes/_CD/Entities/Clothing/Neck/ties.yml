@@ -1,0 +1,14 @@
+- type: entity
+  parent: ClothingNeckTieBase
+  id: ClothingNeckTieCDGB
+  name: CDGB tie
+  description: A tie in Cosmatic Drift Governance Board colors.
+  components:
+  - type: Sprite
+    sprite: _CD/Clothing/Neck/Ties/cdgb.rsi
+  - type: Clothing
+    sprite: _CD/Clothing/Neck/Ties/cdgb.rsi
+  - type: Item
+    storedSprite:
+      state: storage
+      sprite: _CD/Clothing/Neck/Ties/cdgb.rsi

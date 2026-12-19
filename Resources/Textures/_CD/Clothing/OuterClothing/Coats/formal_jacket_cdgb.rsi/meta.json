@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "license": "CC-BY-3.0",
+  "copyright": "Taken from Wizard's Den 14 at https://github.com/space-wizards/space-station-14/commit/b2db76f07c03c3dc9fec8fe8979b9d56e732fd63 and edited by Nairod (Github) for CD14",
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "states": [
+    {
+      "name": "icon"
+    },
+    {
+      "name": "equipped-OUTERCLOTHING",
+      "directions": 4
+    },
+    {
+      "name": "inhand-left",
+      "directions": 4
+    },
+    {
+      "name": "inhand-right",
+      "directions": 4
+    }
+  ]
+}
